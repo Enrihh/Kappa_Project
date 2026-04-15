@@ -1,0 +1,64 @@
+.green-text {
+    color: green;
+    font-style: italic;
+}
+
+.blue-text {
+    color: blue;
+    font-style: italic;
+}
+
+.dName {
+    background-color: blue;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.dType {
+    background-color: green;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.dPicture {
+    background-color: brown;
+    padding: 10px;
+    width: 300px;
+}
+
+.dBackground {
+    background-color: pink;
+    padding: 10px;
+    margin: 10px;
+}
+
+.main {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.dName h1 {
+    margin: 0;
+}
+.rotating-cat {
+    width: 150px; 
+    display: block;
+    position: relative;
+    animation-name: crazy-cat;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate; 
+    animation-timing-function: cubic-bezier(0.7, 0, 0.84, 0); 
+}
+@keyframes crazy-cat {
+    0% {
+        transform: translateX(0px) scale(1) rotate(0deg);
+    }
+    50% {
+        transform: translateX(calc(50vw - 75px))  scale(0.5) rotate(180deg);
+    }
+    100% {
+        transform: translateX(calc(100vw - 160px)) scale(1) rotate(360deg);
+    }
+}
+

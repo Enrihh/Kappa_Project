@@ -1,0 +1,103 @@
+<html>
+<head>
+    <title> Задание </title>
+    <link rel="stylesheet" href="АйтизаданиеЦССАнимация.css">
+</head>
+<body>
+    <p class="green-text"> Сегодня делается задание по информатике </p>
+    <p class="blue-text"> Сделано задание по информатике </p>
+    <div class="main">
+        <div class="dBackground">
+            <div class="dName">
+                <h1> Король Лев </h1>
+            </div>
+            <div class="dType">
+                <p> Мультфильм студии Дисней </p>
+            </div>
+            <div class="dPicture">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgVfHORQFLyUf_rNove-xUmxIskDeMJ63REz_YIMQ6S0vCyQdkBvJos4igKspvCgpqnpy8h0xM--1uckzZIxDgyoHy37-MowkF-YzvVx8&s=10" width="100%">
+            </div>
+        </div>
+        <div class="dBackground">
+            <div class="dName">
+                <h1> Корпорация монстров </h1>
+            </div>
+            <div class="dType">
+                <p> Мультфильм студии Pixar </p>
+            </div>
+            <div class="dPicture">
+                <img src= "https://memepedia.ru/wp-content/uploads/2019/09/mayk-vazovski-s-litsom-salli-7.jpg" width ="100%">
+            </div>
+        </div>
+    </div>
+    <img class="rotating-cat" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgVfHORQFLyUf_rNove-xUmxIskDeMJ63REz_YIMQ6S0vCyQdkBvJos4igKspvCgpqnpy8h0xM--1uckzZIxDgyoHy37-MowkF-YzvVx8&s=10" alt="Кот">
+    <p> <a href="https://en.wikipedia.org/wiki/Cat"> wiki </a> </p>
+    <ol>
+        <li> <p class="blue-text"> Кот1 </p> </li>
+        <li> <p class="green-text">Кот2 </p> </li>
+        <li> Кот3 </li>
+    </ol>
+    <ul>
+        <li> <p class="blue-text"> Кот4 </p> </li>
+        <li> Кот5 </li>
+        <li> <p class="green-text"> Кот6 </p> </li>  
+    </ul> 
+    <table border= 1>
+        <caption> Table росписание </caption>
+        <thead>
+            <tr>
+                <td> 9:00 </td> 
+                <th> русский </th>
+                <th> русский </th>
+                <th colspan="2"> физра </th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td> 11:02 </td>
+                <td rowspan = 2> английский </td>
+                <td> геогрфия </td>
+                <td> хистори </td>
+            </tr>
+        </tbody>
+    </table>
+<hr> 
+  <button onclick="hi()"> Нажми</button>
+  <p id="pText"> Привет </p>
+  <button onclick="changed()"> Нажми меня (Что-то произошло) </button>
+  <p id="greeting"> Привет </p>
+  <button onclick="changeText()">изменить</button>
+<script src="АйтизаданиеЦССАнимация.js"></script>
+<div class="dBackground" style="max-width: 320px;">
+        <div class="dName">
+            <h1>Оценка контента</h1>
+        </div>
+        <div class="dPicture">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgVfHORQFLyUf_rNove-xUmxIskDeMJ63REz_YIMQ6S0vCyQdkBvJos4igKspvCgpqnpy8h0xM--1uckzZIxDgyoHy37-MowkF-YzvVx8&s=10" width="100%">
+        </div>
+        <div style="padding: 10px; text-align: center;">
+            <button onclick="addLike()"> Лайк </button>
+            <span id="LikeCount"> 0 </span>
+            
+            <button onclick="addDislike()"> ДизЛайк </button>
+            <span id="DislikeCount"> 0 </span>
+        </div>
+        <div style="padding: 10px; border-top: 1px solid #ccc; text-align: center;">
+            <strong> Рейтинг: </strong>
+            <span id="RatingValue"> 0 </span>
+        </div>
+    </div>
+<div class="dBackground">
+    <div class="dName">
+        <h1>Авторизация</h1>
+    </div>
+    <div>
+        <input type= "text" id="login" placeholder= "Введите логин:">
+        <input type= "password" id="password" placeholder= "Введите пароль:">
+        <button onclick="Auth()"> Войти </button>
+        <p id="Message"></p>
+    </div>
+</div>
+
+</body>
+</html>
